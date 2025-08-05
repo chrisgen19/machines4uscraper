@@ -1,0 +1,4 @@
+{
+  "/api/scrape-v2/route": "app/api/scrape-v2/route.js",
+  "/page": "app/page.js"
+}
